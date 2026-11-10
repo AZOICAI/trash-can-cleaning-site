@@ -59,15 +59,15 @@ const WEB3FORMS_ACCESS_KEY = "d80e1d01-fcbc-4279-8f65-ddb1c8e8df61";
 // One live Payment Link per plan. Extra bins are optional add-ons on Stripe checkout
 // (adjustable quantity, up to 4 extra bins / $5 each).
 const STRIPE_PAYMENT_LINKS = {
-  firstaid: "https://book.stripe.com/5kQfZhb0DdF6df3daMf3a03",
-  monthly: "https://buy.stripe.com/28EeVd1q3asU3EteeQf3a0l", // First cleaning paid now + monthly recurring billing after the first visit
-  quarterly: "https://buy.stripe.com/fZucN5d8L6cE2Ap4Egf3a0m", // First cleaning paid now + quarterly recurring billing after the first visit
+  firstaid: "https://buy.stripe.com/28E28r3ybeJa8YN8Uwf3a0p",
+  monthly: "https://buy.stripe.com/bJe6oH6Kn44w5MBdaMf3a0n", // First cleaning paid now + monthly recurring billing after the first visit
+  quarterly: "https://buy.stripe.com/aFa5kD9Wz1Wo1wl9YAf3a0o", // First cleaning paid now + quarterly recurring billing after the first visit
 };
 
 const PLAN_LABELS = {
   monthly: "Monthly Checkup — first cleaning $89.95, then normal monthly billing",
   quarterly: "Quarterly Booster — first cleaning $89.95, then normal quarterly billing",
-  firstaid: "First Aid (One-Time Deep Clean) — $89.95",
+  firstaid: "First Aid (One-Time Deep Clean) — $49.99",
 };
 
 function extraBinsFromSelection(binsValue) {
