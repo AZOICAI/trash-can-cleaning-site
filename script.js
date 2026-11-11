@@ -65,8 +65,8 @@ const STRIPE_PAYMENT_LINKS = {
 };
 
 const PLAN_LABELS = {
-  monthly: "Monthly Checkup — first cleaning $89.95, then normal monthly billing",
-  quarterly: "Quarterly Booster — first cleaning $89.95, then normal quarterly billing",
+  monthly: "Monthly Checkup — first cleaning $49.99, then normal monthly billing",
+  quarterly: "Quarterly Booster — first cleaning $49.99, then normal quarterly billing",
   firstaid: "First Aid (One-Time Deep Clean) — $49.99",
 };
 

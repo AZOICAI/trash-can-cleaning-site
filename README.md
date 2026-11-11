@@ -40,7 +40,7 @@ Then visit http://localhost:8000
 Live Payment Links are already wired in `script.js` for:
 - Monthly Checkup — $29.99/mo
 - Quarterly Booster — $39.99 every 3 months
-- First Aid — $89.95 one-time
+- First Aid — $49.99 one-time
 
 After booking, customers are sent to Stripe Checkout to enter card details. Manage links in the [Stripe Dashboard](https://dashboard.stripe.com/payment-links).
 
